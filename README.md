@@ -14,6 +14,10 @@ Each card carries its own schedule: an ease factor, a streak, a gap in days, a l
 
 The queue each day is just "cards whose due date has arrived, plus new cards." When it's empty, you're done. Come back tomorrow.
 
+## Why I decided to build this
+
+I was inspired by Anki, an app I never got to fully apreciate. Anki is a desktop app, it's IOS equivalent cossts money. Therefore, I built a similar app that's primary focus isn't language learning but studying in general. I also designed my app to be fairly easy to use for newcommers.
+
 ## Stack
 
 - **Backend:** Django + Django REST Framework, session auth
@@ -32,7 +36,7 @@ python manage.py runserver
 ```
 Frontend, in a second terminal:
 
-```bash
+```
 cd frontend
 npm install
 npm run dev
